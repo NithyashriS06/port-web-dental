@@ -22,11 +22,11 @@ type NativeButtonProps = CommonProps &
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-navy text-ivory hover:bg-navy-deep focus-visible:outline-navy border border-navy",
+    "bg-ink text-lavender hover:bg-ink-deep focus-visible:outline-ink border border-ink",
   secondary:
-    "bg-transparent text-navy border border-navy/25 hover:border-navy/60 hover:bg-navy/[0.03]",
+    "bg-transparent text-ink border border-ink/25 hover:border-ink/60 hover:bg-ink/[0.03]",
   ghost:
-    "bg-transparent text-navy border border-transparent hover:bg-navy/[0.04] underline underline-offset-4 decoration-navy/30",
+    "bg-transparent text-ink border border-transparent hover:bg-ink/[0.04] underline underline-offset-4 decoration-ink/30",
 };
 
 const baseStyles =

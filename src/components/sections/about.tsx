@@ -28,7 +28,7 @@ export function About() {
     <section id="about" className="section-pad">
       <div className="container-shell grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2rem] border border-navy/10 bg-white p-3">
+          <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-white p-3">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem]">
               <Image
                 src={images.about.src}
@@ -38,9 +38,9 @@ export function About() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute right-8 bottom-8 left-8 rounded-2xl bg-navy/88 p-5 text-ivory backdrop-blur">
-              <p className="caption-3 text-gold">Our philosophy</p>
-              <p className="body-5 mt-2 text-ivory/85">
+            <div className="absolute right-8 bottom-8 left-8 rounded-2xl bg-ink/88 p-5 text-lavender backdrop-blur">
+              <p className="caption-3 text-peach">Our philosophy</p>
+              <p className="body-5 mt-2 text-lavender/85">
                 Good dentistry is not only about treatment. It is about trust, comfort and clarity.
               </p>
             </div>
@@ -58,12 +58,12 @@ export function About() {
           <div className="mt-10 space-y-6">
             {strengths.map((item, index) => (
               <Reveal key={item.title} delay={index * 0.06}>
-                <div className="flex gap-4 border-t border-navy/10 pt-6">
-                  <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-navy/[0.04] text-navy">
+                <div className="flex gap-4 border-t border-ink/10 pt-6">
+                  <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-ink/[0.04] text-ink">
                     <item.icon size={22} weight="regular" aria-hidden="true" />
                   </div>
                   <div>
-                    <h3 className="title-2 text-navy">{item.title}</h3>
+                    <h3 className="title-2 text-ink">{item.title}</h3>
                     <p className="body-6 mt-2 max-w-[520px] text-muted">{item.text}</p>
                   </div>
                 </div>

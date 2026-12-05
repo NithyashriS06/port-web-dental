@@ -7,7 +7,7 @@ const icons = [CalendarCheck, ChatCircleDots, ClipboardText];
 
 export function PatientJourney() {
   return (
-    <section id="journey" className="section-pad">
+    <section id="journey" className="section-pad bg-powder-soft">
       <div className="container-shell">
         <Reveal>
           <SectionHeading
@@ -26,12 +26,12 @@ export function PatientJourney() {
               <Reveal key={step.title} delay={index * 0.08}>
                 <div className="card-surface h-full p-8">
                   <div className="flex items-center justify-between gap-4">
-                    <div className="flex size-12 items-center justify-center rounded-2xl bg-navy text-gold">
+                    <div className="flex size-12 items-center justify-center rounded-2xl bg-ink text-peach">
                       <Icon size={22} weight="regular" aria-hidden="true" />
                     </div>
-                    <p className="caption-3 text-gold-deep">Step 0{index + 1}</p>
+                    <p className="caption-3 text-peach-deep">Step 0{index + 1}</p>
                   </div>
-                  <h3 className="title-1 mt-8 text-navy">{step.title}</h3>
+                  <h3 className="title-1 mt-8 text-ink">{step.title}</h3>
                   <p className="body-6 mt-3 text-muted">{step.description}</p>
                 </div>
               </Reveal>

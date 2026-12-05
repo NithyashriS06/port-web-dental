@@ -1,28 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --navy: #17324d;
-  --navy-deep: #10243a;
-  --slate: #526c85;
-  --muted: #5d6b78;
-  --ivory: #f7f5ef;
-  --ivory-soft: #fffdf8;
-  --gold: #c4a46c;
-  --gold-deep: #8a6a32;
-  --line: rgba(23, 50, 77, 0.12);
+  --ink: #26344d;
+  --ink-deep: #182135;
+  --muted: #545f77;
+  --lavender: #e9e8f8;
+  --lavender-soft: #f4f3fb;
+  --powder: #8db9f0;
+  --powder-soft: #e4eefc;
+  --peach: #f5b69e;
+  --peach-deep: #9c4a30;
+  --line: rgba(38, 52, 77, 0.12);
 }
 
 @theme inline {
-  --color-navy: var(--navy);
-  --color-navy-deep: var(--navy-deep);
-  --color-slate: var(--slate);
+  --color-ink: var(--ink);
+  --color-ink-deep: var(--ink-deep);
   --color-muted: var(--muted);
-  --color-ivory: var(--ivory);
-  --color-ivory-soft: var(--ivory-soft);
-  --color-gold: var(--gold);
-  --color-gold-deep: var(--gold-deep);
+  --color-lavender: var(--lavender);
+  --color-lavender-soft: var(--lavender-soft);
+  --color-powder: var(--powder);
+  --color-powder-soft: var(--powder-soft);
+  --color-peach: var(--peach);
+  --color-peach-deep: var(--peach-deep);
   --color-line: var(--line);
-  --font-sans: var(--font-manrope);
+  --font-sans: var(--font-body);
   --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -31,10 +33,33 @@ html {
 }
 
 body {
-  background-color: var(--ivory);
-  color: var(--navy);
-  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--lavender);
+  color: var(--ink);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-variant-ligatures: common-ligatures;
   overflow-x: hidden;
+}
+
+.heading-1,
+.heading-2,
+.heading-3,
+.heading-4,
+.heading-5,
+.heading-6,
+.title-1,
+.title-2,
+.title-3,
+.title-4,
+.title-5 {
+  font-family: var(--font-heading), Georgia, "Times New Roman", serif;
+  font-optical-sizing: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }
 
 section[id],
@@ -43,100 +68,100 @@ div[id] {
 }
 
 ::selection {
-  background: var(--navy);
-  color: var(--ivory);
+  background: var(--peach);
+  color: var(--ink-deep);
 }
 
 :focus-visible {
-  outline: 2px solid var(--navy);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
 .on-dark :focus-visible {
-  outline-color: var(--gold);
+  outline-color: var(--peach);
 }
 
 .heading-1 {
-  @apply text-4xl font-semibold text-balance sm:text-5xl lg:text-6xl;
+  @apply text-[2.5rem] leading-[1.06] font-light tracking-[-0.02em] text-balance sm:text-6xl lg:text-7xl;
 }
 .heading-2 {
-  @apply text-4xl font-semibold text-balance sm:text-5xl;
+  @apply text-[2rem] leading-[1.1] font-light tracking-[-0.015em] text-balance sm:text-4xl lg:text-5xl;
 }
 .heading-3 {
-  @apply text-3xl font-semibold text-balance sm:text-4xl;
+  @apply text-[1.75rem] leading-[1.15] font-normal tracking-[-0.01em] text-balance sm:text-3xl;
 }
 .heading-4 {
-  @apply text-2xl font-semibold text-balance sm:text-3xl;
+  @apply text-xl leading-[1.2] font-normal text-balance sm:text-2xl;
 }
 .heading-5 {
-  @apply text-xl font-semibold text-balance sm:text-2xl;
+  @apply text-lg leading-[1.25] font-normal text-balance sm:text-xl;
 }
 .heading-6 {
-  @apply text-xl font-semibold text-balance;
+  @apply text-lg leading-[1.3] font-normal text-balance;
 }
 
 .title-1 {
-  @apply text-xl font-medium text-balance;
+  @apply text-xl font-normal text-balance;
 }
 .title-2 {
-  @apply text-lg font-medium text-balance;
+  @apply text-lg font-normal text-balance;
 }
 .title-3 {
-  @apply text-base font-medium text-balance;
+  @apply text-base font-normal text-balance;
 }
 .title-4 {
-  @apply text-sm font-medium text-balance;
+  @apply text-sm font-normal text-balance;
 }
 .title-5 {
-  @apply text-xs font-medium text-balance;
+  @apply text-xs font-normal text-balance;
 }
 
 .body-1 {
-  @apply text-base font-semibold text-pretty;
+  @apply text-base font-medium leading-relaxed text-pretty;
 }
 .body-2 {
-  @apply text-base font-medium text-pretty;
+  @apply text-base font-normal leading-relaxed text-pretty;
 }
 .body-3 {
-  @apply text-base font-normal text-pretty;
+  @apply text-[1.0625rem] font-normal leading-relaxed text-pretty;
 }
 .body-4 {
-  @apply text-sm font-semibold text-pretty;
+  @apply text-sm font-medium leading-relaxed text-pretty;
 }
 .body-5 {
-  @apply text-sm font-medium text-pretty;
+  @apply text-[0.9375rem] font-normal leading-relaxed text-pretty;
 }
 .body-6 {
-  @apply text-sm font-normal text-pretty;
+  @apply text-[0.9375rem] font-normal leading-[1.7] text-pretty;
 }
 
 .button-lg {
-  @apply text-lg font-semibold;
+  @apply text-lg font-medium;
 }
 .button-md {
-  @apply text-base font-semibold;
+  @apply text-base font-medium;
 }
 .button-sm {
-  @apply text-sm font-semibold;
+  @apply text-sm font-medium;
 }
 .button-xsm {
-  @apply text-xs font-semibold;
+  @apply text-xs font-medium;
 }
 
 .caption-1 {
-  @apply text-sm font-medium text-pretty;
+  @apply text-sm font-medium leading-normal text-pretty;
 }
 .caption-2 {
-  @apply text-sm font-normal text-pretty;
+  @apply text-sm font-normal leading-normal text-pretty;
 }
 .caption-3 {
-  @apply text-xs font-semibold text-pretty;
+  @apply text-xs font-medium leading-normal text-pretty;
 }
 .caption-4 {
-  @apply text-xs font-medium text-pretty;
+  @apply text-xs font-normal leading-normal text-pretty;
 }
 .caption-5 {
-  @apply text-xs font-normal text-pretty;
+  @apply text-xs font-normal leading-normal text-pretty;
 }
 
 .container-shell {
@@ -148,18 +173,20 @@ div[id] {
 }
 
 .card-surface {
-  @apply rounded-2xl border border-navy/10 bg-white;
+  @apply rounded-2xl border border-ink/10 bg-white shadow-[0_1px_2px_rgba(38,52,77,0.04)];
 }
 
 .eyebrow {
-  @apply text-xs font-semibold uppercase tracking-[0.18em] text-gold-deep;
+  @apply text-xs font-medium uppercase tracking-[0.22em] text-peach-deep;
 }
 
-.hero-gradient {
-  background-image: linear-gradient(90deg, var(--navy), var(--slate));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+.on-dark .eyebrow,
+.eyebrow-light {
+  color: var(--peach);
+}
+
+.hero-headline-accent {
+  color: var(--peach-deep);
 }
 
 [data-tagline-word] {
@@ -172,7 +199,7 @@ div[id] {
 }
 
 .skip-link {
-  @apply fixed top-3 left-3 z-100 -translate-y-16 rounded-lg bg-navy px-3 py-2 text-ivory transition-transform duration-500 ease-premium;
+  @apply fixed top-3 left-3 z-100 -translate-y-16 rounded-lg bg-ink px-3 py-2 text-lavender transition-transform duration-500 ease-premium;
 }
 .skip-link:focus {
   @apply translate-y-0;

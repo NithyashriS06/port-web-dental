@@ -16,10 +16,12 @@ export function Hero() {
             <p className="eyebrow">{site.heroEyebrow}</p>
           </Reveal>
           <Reveal delay={0.05}>
-            <h1 className="heading-1 hero-gradient mt-6 max-w-[680px]">
+            <h1 className="heading-1 mt-6 max-w-[680px]">
               {site.heroHeadlineLines[0]}
               <br />
-              {site.heroHeadlineLines[1]}
+              <span className="hero-headline-accent">
+                {site.heroHeadlineLines[1]}
+              </span>
             </h1>
           </Reveal>
           <Reveal delay={0.1}>
@@ -45,14 +47,14 @@ export function Hero() {
             </div>
           </Reveal>
           <Reveal delay={0.2}>
-            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-navy/10 pt-6">
+            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-ink/10 pt-6">
               {[
                 "Six treatment areas",
                 "Form or WhatsApp enquiries",
                 "Demo clinic concept",
               ].map((item) => (
                 <p key={item} className="caption-1 flex items-center gap-2 text-muted">
-                  <CheckCircle size={16} weight="regular" className="text-gold-deep" aria-hidden="true" />
+                  <CheckCircle size={16} weight="regular" className="text-peach-deep" aria-hidden="true" />
                   {item}
                 </p>
               ))}
@@ -61,8 +63,12 @@ export function Hero() {
         </div>
 
         <Reveal delay={0.12} className="relative">
-          <div className="relative overflow-hidden rounded-[2rem] border border-navy/10 bg-white p-3 shadow-[0_20px_60px_rgba(16,36,58,0.10)]">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] bg-navy/5">
+          <div
+            className="absolute -right-4 -bottom-4 h-44 w-44 rounded-[2rem] bg-powder/55 sm:-right-6 sm:-bottom-6"
+            aria-hidden="true"
+          />
+          <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-white p-3 shadow-[0_20px_60px_rgba(38,52,77,0.10)]">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] bg-powder-soft">
               <Image
                 src={images.hero.src}
                 alt={images.hero.alt}
@@ -72,9 +78,9 @@ export function Hero() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute bottom-8 left-8 max-w-[260px] rounded-2xl border border-white/70 bg-ivory-soft/92 p-4 shadow-sm backdrop-blur">
-              <p className="caption-3 text-gold-deep">A welcoming first visit</p>
-              <p className="body-6 mt-2 text-navy">
+            <div className="absolute bottom-8 left-8 max-w-[260px] rounded-2xl border border-white/70 bg-lavender-soft/92 p-4 shadow-sm backdrop-blur">
+              <p className="caption-3 text-peach-deep">A welcoming first visit</p>
+              <p className="body-6 mt-2 text-ink">
                 {site.heroCaption}
               </p>
             </div>

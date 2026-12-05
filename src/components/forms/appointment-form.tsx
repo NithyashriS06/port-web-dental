@@ -109,15 +109,15 @@ export function AppointmentForm() {
   }
 
   const fieldClass =
-    "mt-2 w-full rounded-xl border border-navy/15 bg-white px-4 py-3 body-6 text-navy placeholder:text-navy/35 transition-[border-color,box-shadow] duration-200 ease-premium focus:border-navy/40 focus:outline-none focus:ring-2 focus:ring-gold/30";
-  const labelClass = "caption-3 text-navy";
+    "mt-2 w-full rounded-xl border border-ink/15 bg-white px-4 py-3 body-6 text-ink placeholder:text-ink/35 transition-[border-color,box-shadow] duration-200 ease-premium focus:border-ink/40 focus:outline-none focus:ring-2 focus:ring-peach-deep/25";
+  const labelClass = "caption-3 text-ink";
 
   return (
     <form onSubmit={handleSubmit} className="card-surface p-6 sm:p-8" noValidate>
       <div className="flex items-start justify-between gap-4">
         <div>
           <p className="eyebrow">Appointment enquiry</p>
-          <h3 className="title-1 mt-3 text-navy">Request a visit</h3>
+          <h3 className="title-1 mt-3 text-ink">Request a visit</h3>
           <p className="body-6 mt-2 text-muted">
             Share a few details and the clinic can follow up to confirm a suitable time.
           </p>
@@ -127,7 +127,7 @@ export function AppointmentForm() {
             href={whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden min-h-11 items-center gap-2 rounded-full border border-navy/15 px-4 py-2 button-sm text-navy transition-colors duration-200 ease-premium hover:bg-navy/[0.03] sm:inline-flex"
+            className="hidden min-h-11 items-center gap-2 rounded-full border border-ink/15 px-4 py-2 button-sm text-ink transition-colors duration-200 ease-premium hover:bg-ink/[0.03] sm:inline-flex"
           >
             <WhatsappLogo size={16} weight="regular" aria-hidden="true" />
             WhatsApp
@@ -150,7 +150,7 @@ export function AppointmentForm() {
             placeholder="Your name"
             required
           />
-          {errors.name ? <p id="name-error" className="caption-2 mt-2 text-[#8A3A2F]">{errors.name}</p> : null}
+          {errors.name ? <p id="name-error" className="caption-2 mt-2 text-peach-deep">{errors.name}</p> : null}
         </div>
         <div>
           <label htmlFor="email" className={labelClass}>Email address</label>
@@ -167,7 +167,7 @@ export function AppointmentForm() {
             placeholder="you@example.com"
             required
           />
-          {errors.email ? <p id="email-error" className="caption-2 mt-2 text-[#8A3A2F]">{errors.email}</p> : null}
+          {errors.email ? <p id="email-error" className="caption-2 mt-2 text-peach-deep">{errors.email}</p> : null}
         </div>
         <div>
           <label htmlFor="phone" className={labelClass}>Phone number</label>
@@ -184,7 +184,7 @@ export function AppointmentForm() {
             placeholder="+91 90000 00000"
             required
           />
-          {errors.phone ? <p id="phone-error" className="caption-2 mt-2 text-[#8A3A2F]">{errors.phone}</p> : null}
+          {errors.phone ? <p id="phone-error" className="caption-2 mt-2 text-peach-deep">{errors.phone}</p> : null}
         </div>
         <div>
           <label htmlFor="date" className={labelClass}>Preferred date</label>
@@ -199,7 +199,7 @@ export function AppointmentForm() {
             aria-describedby={errors.date ? "date-error" : undefined}
             required
           />
-          {errors.date ? <p id="date-error" className="caption-2 mt-2 text-[#8A3A2F]">{errors.date}</p> : null}
+          {errors.date ? <p id="date-error" className="caption-2 mt-2 text-peach-deep">{errors.date}</p> : null}
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="treatment" className={labelClass}>Preferred treatment</label>
@@ -221,7 +221,7 @@ export function AppointmentForm() {
             ))}
             <option value="Not sure yet">Not sure yet</option>
           </select>
-          {errors.treatment ? <p id="treatment-error" className="caption-2 mt-2 text-[#8A3A2F]">{errors.treatment}</p> : null}
+          {errors.treatment ? <p id="treatment-error" className="caption-2 mt-2 text-peach-deep">{errors.treatment}</p> : null}
         </div>
         <div className="sm:col-span-2">
           <label htmlFor="message" className={labelClass}>Message</label>
@@ -237,7 +237,7 @@ export function AppointmentForm() {
             placeholder="Tell us what you would like help with."
             required
           />
-          {errors.message ? <p id="message-error" className="caption-2 mt-2 text-[#8A3A2F]">{errors.message}</p> : null}
+          {errors.message ? <p id="message-error" className="caption-2 mt-2 text-peach-deep">{errors.message}</p> : null}
         </div>
       </div>
 
@@ -251,8 +251,8 @@ export function AppointmentForm() {
           aria-live="polite"
           className={`caption-2 mt-4 rounded-xl px-4 py-3 ${
             status === "success"
-              ? "bg-[#EEF4EF] text-navy"
-              : "bg-[#FAF1EE] text-[#7A332A]"
+              ? "bg-powder-soft text-ink"
+              : "bg-peach/25 text-peach-deep"
           }`}
         >
           {statusMessage}
@@ -263,7 +263,7 @@ export function AppointmentForm() {
         <button
           type="submit"
           disabled={status === "loading"}
-          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-navy bg-navy px-5 py-2 button-md text-ivory transition-[color,background-color,transform,opacity] duration-200 ease-premium hover:bg-navy-deep active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
+          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-ink bg-ink px-5 py-2 button-md text-lavender transition-[color,background-color,transform,opacity] duration-200 ease-premium hover:bg-ink-deep active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === "loading" ? (
             <>
@@ -282,7 +282,7 @@ export function AppointmentForm() {
             href={whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center gap-2 button-sm text-navy underline decoration-navy/25 underline-offset-4 sm:hidden"
+            className="inline-flex min-h-11 items-center gap-2 button-sm text-ink underline decoration-ink/25 underline-offset-4 sm:hidden"
           >
             <WhatsappLogo size={16} weight="regular" aria-hidden="true" />
             Send a WhatsApp enquiry

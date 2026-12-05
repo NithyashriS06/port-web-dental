@@ -28,12 +28,12 @@ export function Contact() {
           <Reveal>
             <div className="space-y-6">
               <div className="card-surface p-6 sm:p-8">
-                <p className="title-2 text-navy">Clinic details</p>
+                <p className="title-2 text-ink">Clinic details</p>
                 <div className="mt-6 space-y-5">
                   <div className="flex gap-4">
-                    <MapPin size={22} className="mt-0.5 shrink-0 text-gold-deep" aria-hidden="true" />
+                    <MapPin size={22} className="mt-0.5 shrink-0 text-peach-deep" aria-hidden="true" />
                     <div>
-                      <p className="caption-3 text-navy">Address</p>
+                      <p className="caption-3 text-ink">Address</p>
                       <p className="body-6 mt-1 text-muted">
                         {site.addressLine}
                         <br />
@@ -42,31 +42,31 @@ export function Contact() {
                     </div>
                   </div>
                   <div className="flex gap-4">
-                    <Clock size={22} className="mt-0.5 shrink-0 text-gold-deep" aria-hidden="true" />
+                    <Clock size={22} className="mt-0.5 shrink-0 text-peach-deep" aria-hidden="true" />
                     <div>
-                      <p className="caption-3 text-navy">Opening hours</p>
+                      <p className="caption-3 text-ink">Opening hours</p>
                       <p className="body-6 mt-1 text-muted">{site.openingHours}</p>
                     </div>
                   </div>
                   <div className="flex gap-4">
-                    <Phone size={22} className="mt-0.5 shrink-0 text-gold-deep" aria-hidden="true" />
+                    <Phone size={22} className="mt-0.5 shrink-0 text-peach-deep" aria-hidden="true" />
                     <div>
-                      <p className="caption-3 text-navy">Phone</p>
+                      <p className="caption-3 text-ink">Phone</p>
                       <a
                         href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}
-                        className="body-6 mt-1 block text-muted underline decoration-navy/20 underline-offset-4 transition-colors duration-200 hover:text-navy"
+                        className="body-6 mt-1 block text-muted underline decoration-ink/20 underline-offset-4 transition-colors duration-200 hover:text-ink"
                       >
                         {site.phone}
                       </a>
                     </div>
                   </div>
                   <div className="flex gap-4">
-                    <EnvelopeSimple size={22} className="mt-0.5 shrink-0 text-gold-deep" aria-hidden="true" />
+                    <EnvelopeSimple size={22} className="mt-0.5 shrink-0 text-peach-deep" aria-hidden="true" />
                     <div>
-                      <p className="caption-3 text-navy">Email</p>
+                      <p className="caption-3 text-ink">Email</p>
                       <a
                         href={`mailto:${site.email}`}
-                        className="body-6 mt-1 block text-muted underline decoration-navy/20 underline-offset-4 transition-colors duration-200 hover:text-navy"
+                        className="body-6 mt-1 block text-muted underline decoration-ink/20 underline-offset-4 transition-colors duration-200 hover:text-ink"
                       >
                         {site.email}
                       </a>
@@ -79,19 +79,19 @@ export function Contact() {
                     href={whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-full border border-navy bg-navy px-4 py-2 button-sm text-ivory transition-colors duration-200 ease-premium hover:bg-navy-deep"
+                    className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-full border border-ink bg-ink px-4 py-2 button-sm text-lavender transition-colors duration-200 ease-premium hover:bg-ink-deep"
                   >
                     <WhatsappLogo size={18} weight="regular" aria-hidden="true" />
                     Message on WhatsApp
                   </a>
                 ) : (
-                  <p className="caption-2 mt-8 rounded-xl bg-ivory px-4 py-3 text-muted">
+                  <p className="caption-2 mt-8 rounded-xl bg-lavender px-4 py-3 text-muted">
                     WhatsApp enquiries will appear here once a clinic number is configured.
                   </p>
                 )}
               </div>
 
-              <div className="overflow-hidden rounded-2xl border border-navy/10 bg-white">
+              <div className="overflow-hidden rounded-2xl border border-ink/10 bg-white">
                 {site.mapsEmbedUrl ? (
                   <iframe
                     title="Lumen Dental Studio location map"
@@ -101,9 +101,9 @@ export function Contact() {
                     className="h-72 w-full border-0"
                   />
                 ) : (
-                  <div className="flex h-72 flex-col justify-end bg-[#EAE6DC] p-8">
+                  <div className="flex h-72 flex-col justify-end bg-powder-soft p-8">
                     <p className="eyebrow">Clinic location</p>
-                    <p className="heading-5 mt-3 max-w-sm text-navy">
+                    <p className="heading-5 mt-3 max-w-sm text-ink">
                       Find us in Bengaluru.
                     </p>
                     <p className="body-6 mt-3 max-w-sm text-muted">

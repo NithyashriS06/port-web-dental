@@ -59,9 +59,9 @@ export function WhyChooseUs() {
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {reasons.map((reason, index) => (
               <Reveal key={reason.title} delay={index * 0.04}>
-                <div className="border-t border-navy/10 pt-5">
-                  <reason.icon size={24} weight="regular" className="text-gold-deep" aria-hidden="true" />
-                  <h3 className="title-3 mt-4 text-navy">{reason.title}</h3>
+                <div className="border-t border-ink/10 pt-5">
+                  <reason.icon size={24} weight="regular" className="text-peach-deep" aria-hidden="true" />
+                  <h3 className="title-3 mt-4 text-ink">{reason.title}</h3>
                   <p className="body-6 mt-2 text-muted">{reason.text}</p>
                 </div>
               </Reveal>
@@ -70,7 +70,7 @@ export function WhyChooseUs() {
         </div>
 
         <Reveal delay={0.1} className="lg:sticky lg:top-28">
-          <div className="relative overflow-hidden rounded-[2rem] border border-navy/10 bg-white p-3">
+          <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-white p-3">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem]">
               <Image
                 src={images.why.src}
@@ -80,8 +80,8 @@ export function WhyChooseUs() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute bottom-8 left-8 rounded-2xl bg-ivory-soft/94 p-5 shadow-sm backdrop-blur">
-              <p className="title-4 text-navy">Built around patient comfort</p>
+            <div className="absolute bottom-8 left-8 rounded-2xl bg-lavender-soft/94 p-5 shadow-sm backdrop-blur">
+              <p className="title-4 text-ink">Built around patient comfort</p>
               <p className="caption-2 mt-2 max-w-[260px] text-muted">
                 A thoughtful environment makes it easier to ask questions and feel confident about care.
               </p>

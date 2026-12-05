@@ -32,7 +32,7 @@ export function Gallery() {
               delay={index * 0.04}
               className={index === 0 ? "sm:col-span-2 lg:col-span-2 lg:row-span-2" : ""}
             >
-              <figure className="group relative h-full overflow-hidden rounded-2xl border border-navy/10 bg-white p-2">
+              <figure className="group relative h-full overflow-hidden rounded-2xl border border-ink/10 bg-white p-2">
                 <div
                   className={`relative w-full overflow-hidden rounded-xl ${
                     index === 0 ? "aspect-[16/9] lg:aspect-[16/10]" : "aspect-[4/3]"

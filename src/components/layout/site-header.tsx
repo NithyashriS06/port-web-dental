@@ -63,7 +63,7 @@ export function SiteHeader() {
       <header className="fixed top-4 left-1/2 z-50 w-[calc(100%-2rem)] max-w-6xl -translate-x-1/2">
         <nav
           aria-label="Primary navigation"
-          className="flex items-center justify-between rounded-full border border-navy/10 bg-ivory/90 px-4 py-2 shadow-[0_8px_30px_rgba(16,36,58,0.08)] backdrop-blur-xl"
+          className="flex items-center justify-between rounded-full border border-ink/10 bg-lavender/90 px-4 py-2 shadow-[0_8px_30px_rgba(38,52,77,0.08)] backdrop-blur-xl"
         >
           <Link
             href="#top"
@@ -71,11 +71,11 @@ export function SiteHeader() {
             className="flex items-center gap-2 rounded-full px-2 py-1"
             aria-label="Lumen Dental Studio, home"
           >
-            <span className="flex size-8 items-center justify-center rounded-full bg-navy text-gold">
-              <span className="block size-3 rounded-full border-2 border-gold" />
+            <span className="flex size-8 items-center justify-center rounded-full bg-ink text-peach">
+              <span className="block size-3 rounded-full border-2 border-peach" />
             </span>
             <span className="leading-tight">
-              <span className="title-4 block text-navy">Lumen</span>
+              <span className="title-4 block text-ink">Lumen</span>
               <span className="caption-5 block text-muted">Dental Studio</span>
             </span>
           </Link>
@@ -87,8 +87,8 @@ export function SiteHeader() {
                 href={item.href}
                 aria-current={active === item.href ? "page" : undefined}
                 className={cn(
-                  "caption-4 rounded-full px-3 py-2 transition-colors duration-200 ease-premium hover:bg-navy/[0.05] hover:text-navy",
-                  active === item.href ? "bg-navy/[0.06] text-navy" : "text-muted",
+                  "caption-4 rounded-full px-3 py-2 transition-colors duration-200 ease-premium hover:bg-ink/[0.05] hover:text-ink",
+                  active === item.href ? "bg-ink/[0.06] text-ink" : "text-muted",
                 )}
               >
                 {item.label}
@@ -99,7 +99,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-2">
             <Link
               href="#contact"
-              className="hidden min-h-11 items-center gap-2 rounded-full border border-navy bg-navy px-4 py-2 button-sm text-ivory transition-colors duration-200 ease-premium hover:bg-navy-deep sm:inline-flex"
+              className="hidden min-h-11 items-center gap-2 rounded-full border border-ink bg-ink px-4 py-2 button-sm text-lavender transition-colors duration-200 ease-premium hover:bg-ink-deep sm:inline-flex"
             >
               <CalendarBlank size={16} weight="regular" aria-hidden="true" />
               Book an appointment
@@ -111,7 +111,7 @@ export function SiteHeader() {
               aria-expanded={open}
               aria-controls="mobile-menu"
               onClick={() => setOpen((value) => !value)}
-              className="flex size-11 items-center justify-center rounded-full border border-navy/15 text-navy transition-colors duration-200 ease-premium hover:bg-navy/[0.04] lg:hidden"
+              className="flex size-11 items-center justify-center rounded-full border border-ink/15 text-ink transition-colors duration-200 ease-premium hover:bg-ink/[0.04] lg:hidden"
             >
               <span className="relative block size-5" aria-hidden="true">
                 <motion.span
@@ -134,7 +134,7 @@ export function SiteHeader() {
         {open ? (
           <motion.div
             id="mobile-menu"
-            className="on-dark fixed inset-0 z-40 flex flex-col bg-navy-deep/95 px-6 pt-28 pb-12 backdrop-blur-xl lg:hidden"
+            className="on-dark fixed inset-0 z-40 flex flex-col bg-ink-deep/95 px-6 pt-28 pb-12 backdrop-blur-xl lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -158,8 +158,8 @@ export function SiteHeader() {
                     onClick={close}
                     aria-current={active === item.href ? "page" : undefined}
                     className={cn(
-                      "heading-5 block border-b border-ivory/10 py-4 text-ivory transition-colors duration-200 ease-premium hover:text-gold",
-                      active === item.href && "text-gold",
+                      "heading-5 block border-b border-lavender/10 py-4 text-lavender transition-colors duration-200 ease-premium hover:text-peach",
+                      active === item.href && "text-peach",
                     )}
                   >
                     {item.label}
@@ -176,12 +176,12 @@ export function SiteHeader() {
               <Link
                 href="#contact"
                 onClick={close}
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-gold bg-gold px-4 py-2 button-md text-navy transition-colors duration-200 ease-premium hover:bg-ivory hover:border-ivory"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-peach bg-peach px-4 py-2 button-md text-ink transition-colors duration-200 ease-premium hover:bg-lavender hover:border-lavender"
               >
                 <CalendarBlank size={18} weight="regular" aria-hidden="true" />
                 Book an appointment
               </Link>
-              <p className="caption-2 mt-6 max-w-[280px] text-ivory/60">
+              <p className="caption-2 mt-6 max-w-[280px] text-lavender/60">
                 Lumen Dental Studio is a demonstration concept. Details are illustrative.
               </p>
             </motion.div>

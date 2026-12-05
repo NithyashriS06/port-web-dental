@@ -36,11 +36,12 @@ export function TaglineReveal() {
   }, [reduce]);
 
   return (
-    <section className="bg-ivory-soft py-20 md:py-28" aria-label="Clinic promise">
+    <section className="bg-powder-soft py-20 md:py-28" aria-label="Clinic promise">
       <div className="container-shell">
         <div ref={ref} className="mx-auto max-w-5xl text-center">
+          <div className="mx-auto mb-6 h-1 w-14 rounded-full bg-peach" aria-hidden="true" />
           <p className="eyebrow mb-6">The Lumen approach</p>
-          <h2 className="heading-2 mx-auto max-w-[980px] text-navy">
+          <h2 className="heading-2 mx-auto max-w-[980px] text-ink">
             {lines.map((line, lineIndex) => (
               <span key={line} className="block">
                 {line.split(" ").map((word) => (

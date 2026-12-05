@@ -27,11 +27,11 @@ export function SectionHeading({
         className,
       )}
     >
-      <p className={cn("eyebrow mb-4", light && "text-gold")}>{eyebrow}</p>
+      <p className={cn("eyebrow mb-4", light && "eyebrow-light")}>{eyebrow}</p>
       <Tag
         className={cn(
           "heading-2",
-          light ? "text-ivory" : "text-navy",
+          light ? "text-lavender" : "text-ink",
         )}
       >
         {title}
@@ -40,7 +40,7 @@ export function SectionHeading({
         <p
           className={cn(
             "body-3 mt-4",
-            light ? "text-ivory/80" : "text-muted",
+            light ? "text-lavender/80" : "text-muted",
             align === "center" && "mx-auto",
           )}
         >

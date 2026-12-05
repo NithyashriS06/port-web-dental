@@ -11,7 +11,7 @@ export function Faq() {
   const [openIndex, setOpenIndex] = useState<number>(0);
 
   return (
-    <section id="faq" className="section-pad bg-ivory-soft">
+    <section id="faq" className="section-pad bg-lavender-soft">
       <div className="container-shell grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
         <Reveal>
           <div>
@@ -33,7 +33,7 @@ export function Faq() {
             const buttonId = `faq-button-${index}`;
             return (
               <Reveal key={faq.question} delay={index * 0.03}>
-                <div className="rounded-2xl border border-navy/10 bg-white">
+                <div className="rounded-2xl border border-ink/10 bg-white">
                   <h3>
                     <button
                       id={buttonId}
@@ -43,10 +43,10 @@ export function Faq() {
                       onClick={() => setOpenIndex(isOpen ? -1 : index)}
                       className="flex w-full items-start justify-between gap-6 px-6 py-5 text-left"
                     >
-                      <span className="title-3 text-navy">{faq.question}</span>
+                      <span className="title-3 text-ink">{faq.question}</span>
                       <span
                         className={cn(
-                          "mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full border border-navy/10 text-navy transition-transform duration-300 ease-premium",
+                          "mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full border border-ink/10 text-ink transition-transform duration-300 ease-premium",
                           isOpen && "rotate-45",
                         )}
                         aria-hidden="true"
