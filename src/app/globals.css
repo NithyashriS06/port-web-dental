@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #17324d;
+  --navy-deep: #10243a;
+  --slate: #526c85;
+  --muted: #5d6b78;
+  --ivory: #f7f5ef;
+  --ivory-soft: #fffdf8;
+  --gold: #c4a46c;
+  --gold-deep: #8a6a32;
+  --line: rgba(23, 50, 77, 0.12);
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-slate: var(--slate);
+  --color-muted: var(--muted);
+  --color-ivory: var(--ivory);
+  --color-ivory-soft: var(--ivory-soft);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-line: var(--line);
+  --font-sans: var(--font-manrope);
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--navy);
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+section[id],
+div[id] {
+  scroll-margin-top: 6rem;
+}
+
+::selection {
+  background: var(--navy);
+  color: var(--ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.on-dark :focus-visible {
+  outline-color: var(--gold);
+}
+
+.heading-1 {
+  @apply text-4xl font-semibold text-balance sm:text-5xl lg:text-6xl;
+}
+.heading-2 {
+  @apply text-4xl font-semibold text-balance sm:text-5xl;
+}
+.heading-3 {
+  @apply text-3xl font-semibold text-balance sm:text-4xl;
+}
+.heading-4 {
+  @apply text-2xl font-semibold text-balance sm:text-3xl;
+}
+.heading-5 {
+  @apply text-xl font-semibold text-balance sm:text-2xl;
+}
+.heading-6 {
+  @apply text-xl font-semibold text-balance;
+}
+
+.title-1 {
+  @apply text-xl font-medium text-balance;
+}
+.title-2 {
+  @apply text-lg font-medium text-balance;
+}
+.title-3 {
+  @apply text-base font-medium text-balance;
+}
+.title-4 {
+  @apply text-sm font-medium text-balance;
+}
+.title-5 {
+  @apply text-xs font-medium text-balance;
+}
+
+.body-1 {
+  @apply text-base font-semibold text-pretty;
+}
+.body-2 {
+  @apply text-base font-medium text-pretty;
+}
+.body-3 {
+  @apply text-base font-normal text-pretty;
+}
+.body-4 {
+  @apply text-sm font-semibold text-pretty;
+}
+.body-5 {
+  @apply text-sm font-medium text-pretty;
+}
+.body-6 {
+  @apply text-sm font-normal text-pretty;
+}
+
+.button-lg {
+  @apply text-lg font-semibold;
+}
+.button-md {
+  @apply text-base font-semibold;
+}
+.button-sm {
+  @apply text-sm font-semibold;
+}
+.button-xsm {
+  @apply text-xs font-semibold;
+}
+
+.caption-1 {
+  @apply text-sm font-medium text-pretty;
+}
+.caption-2 {
+  @apply text-sm font-normal text-pretty;
+}
+.caption-3 {
+  @apply text-xs font-semibold text-pretty;
+}
+.caption-4 {
+  @apply text-xs font-medium text-pretty;
+}
+.caption-5 {
+  @apply text-xs font-normal text-pretty;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12;
+}
+
+.section-pad {
+  @apply py-16 md:py-20 lg:py-24;
+}
+
+.card-surface {
+  @apply rounded-2xl border border-navy/10 bg-white;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.18em] text-gold-deep;
+}
+
+.hero-gradient {
+  background-image: linear-gradient(90deg, var(--navy), var(--slate));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[data-tagline-word] {
+  opacity: 0.3;
+  transition: opacity 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-tagline-word].is-visible {
+  opacity: 1;
+}
+
+.skip-link {
+  @apply fixed top-3 left-3 z-100 -translate-y-16 rounded-lg bg-navy px-3 py-2 text-ivory transition-transform duration-500 ease-premium;
+}
+.skip-link:focus {
+  @apply translate-y-0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-tagline-word] {
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
