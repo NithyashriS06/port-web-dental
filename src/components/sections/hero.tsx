@@ -78,9 +78,9 @@ export function Hero() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute bottom-8 left-8 max-w-[260px] rounded-2xl border border-white/70 bg-lavender-soft/92 p-4 shadow-sm backdrop-blur">
-              <p className="caption-3 text-peach-deep">A welcoming first visit</p>
-              <p className="body-6 mt-2 text-ink">
+            <div className="absolute bottom-8 left-8 max-w-[280px] rounded-2xl border border-white/70 bg-lavender-soft/92 p-4 shadow-sm backdrop-blur">
+              <p className="title-2 text-peach-deep">A welcoming first visit</p>
+              <p className="body-5 mt-2 text-ink">
                 {site.heroCaption}
               </p>
             </div>
